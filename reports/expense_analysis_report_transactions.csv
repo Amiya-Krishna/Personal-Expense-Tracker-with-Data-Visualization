@@ -1,0 +1,371 @@
+date,description,amount,payment_method,account,category,note,month,day,expense_amount,income_amount
+2025-11-08,Local grocery store,-758.91,Net Banking,Manual,Groceries,Synthetic second transaction,2025-11,2025-11-08,758.91,0.0
+2025-11-08,Petrol pump,-1041.63,Upi,Manual,Transport,Synthetic expense record,2025-11,2025-11-08,1041.63,0.0
+2025-11-09,Local grocery store,-758.91,Net Banking,Manual,Groceries,Synthetic second transaction,2025-11,2025-11-09,758.91,0.0
+2025-11-09,Petrol pump,-1041.63,Upi,Manual,Transport,Synthetic expense record,2025-11,2025-11-09,1041.63,0.0
+2025-11-09,Uber ride,-495.29,Cash,Manual,Transport,Synthetic expense record,2025-11,2025-11-09,495.29,0.0
+2025-11-10,Uber ride,-495.29,Cash,Manual,Transport,Synthetic expense record,2025-11,2025-11-10,495.29,0.0
+2025-11-11,Broadband bill,-553.16,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2025-11,2025-11-11,553.16,0.0
+2025-11-12,Broadband bill,-553.16,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2025-11,2025-11-12,553.16,0.0
+2025-11-12,Metro card recharge,-1167.18,Net Banking,Manual,Transport,Synthetic expense record,2025-11,2025-11-12,1167.18,0.0
+2025-11-13,Metro card recharge,-1167.18,Net Banking,Manual,Transport,Synthetic expense record,2025-11,2025-11-13,1167.18,0.0
+2025-11-13,Metro card recharge,-129.06,Net Banking,Manual,Transport,Synthetic expense record,2025-11,2025-11-13,129.06,0.0
+2025-11-14,Metro card recharge,-129.06,Net Banking,Manual,Transport,Synthetic expense record,2025-11,2025-11-14,129.06,0.0
+2025-11-14,Recurring deposit,-2303.3,Upi,Manual,Savings,Synthetic expense record,2025-11,2025-11-14,2303.3,0.0
+2025-11-15,D-Mart groceries,-987.34,Credit Card,Manual,Groceries,Synthetic expense record,2025-11,2025-11-15,987.34,0.0
+2025-11-15,Recurring deposit,-2303.3,Upi,Manual,Savings,Synthetic expense record,2025-11,2025-11-15,2303.3,0.0
+2025-11-16,D-Mart groceries,-987.34,Credit Card,Manual,Groceries,Synthetic expense record,2025-11,2025-11-16,987.34,0.0
+2025-11-16,Pharmacy medicine,-2154.75,Credit Card,Manual,Health,Synthetic expense record,2025-11,2025-11-16,2154.75,0.0
+2025-11-17,Pharmacy medicine,-2154.75,Credit Card,Manual,Health,Synthetic expense record,2025-11,2025-11-17,2154.75,0.0
+2025-11-18,Spotify premium,-337.81,Credit Card,Manual,Entertainment,Synthetic expense record,2025-11,2025-11-18,337.81,0.0
+2025-11-18,Swiggy lunch,-570.02,Cash,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-18,570.02,0.0
+2025-11-19,Book purchase,-1741.48,Debit Card,Manual,Education,Synthetic expense record,2025-11,2025-11-19,1741.48,0.0
+2025-11-19,Spotify premium,-337.81,Credit Card,Manual,Entertainment,Synthetic expense record,2025-11,2025-11-19,337.81,0.0
+2025-11-19,Swiggy lunch,-570.02,Cash,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-19,570.02,0.0
+2025-11-19,Swiggy lunch,-497.73,Upi,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-19,497.73,0.0
+2025-11-20,Book purchase,-2312.83,Debit Card,Manual,Education,Synthetic expense record,2025-11,2025-11-20,2312.83,0.0
+2025-11-20,Book purchase,-1741.48,Debit Card,Manual,Education,Synthetic expense record,2025-11,2025-11-20,1741.48,0.0
+2025-11-20,Swiggy lunch,-497.73,Upi,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-20,497.73,0.0
+2025-11-21,Book purchase,-2312.83,Debit Card,Manual,Education,Synthetic expense record,2025-11,2025-11-21,2312.83,0.0
+2025-11-21,Local grocery store,-926.91,Debit Card,Manual,Groceries,Synthetic expense record,2025-11,2025-11-21,926.91,0.0
+2025-11-22,Local grocery store,-926.91,Debit Card,Manual,Groceries,Synthetic expense record,2025-11,2025-11-22,926.91,0.0
+2025-11-23,Swiggy lunch,-363.68,Credit Card,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-23,363.68,0.0
+2025-11-24,Swiggy lunch,-363.68,Credit Card,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-24,363.68,0.0
+2025-11-25,Book purchase,-792.66,Cash,Manual,Education,Synthetic expense record,2025-11,2025-11-25,792.66,0.0
+2025-11-25,Swiggy lunch,-530.64,Cash,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-25,530.64,0.0
+2025-11-26,Book purchase,-792.66,Cash,Manual,Education,Synthetic expense record,2025-11,2025-11-26,792.66,0.0
+2025-11-26,Broadband bill,-765.55,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2025-11,2025-11-26,765.55,0.0
+2025-11-26,Swiggy lunch,-530.64,Cash,Manual,Food & Dining,Synthetic second transaction,2025-11,2025-11-26,530.64,0.0
+2025-11-27,Broadband bill,-765.55,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2025-11,2025-11-27,765.55,0.0
+2025-11-27,Metro card recharge,-482.85,Upi,Manual,Transport,Synthetic second transaction,2025-11,2025-11-27,482.85,0.0
+2025-11-27,Swiggy lunch,-643.13,Cash,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-27,643.13,0.0
+2025-11-28,Metro card recharge,-482.85,Upi,Manual,Transport,Synthetic second transaction,2025-11,2025-11-28,482.85,0.0
+2025-11-28,Swiggy lunch,-643.13,Cash,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-28,643.13,0.0
+2025-11-28,Zomato dinner,-924.42,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-28,924.42,0.0
+2025-11-29,Swiggy lunch,-200.0,Cash,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-29,200.0,0.0
+2025-11-29,Zomato dinner,-924.42,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-29,924.42,0.0
+2025-11-30,Swiggy lunch,-600.75,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-30,600.75,0.0
+2025-11-30,Swiggy lunch,-200.0,Cash,Manual,Food & Dining,Synthetic expense record,2025-11,2025-11-30,200.0,0.0
+2025-12-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2025-12,2025-12-01,0.0,35000.0
+2025-12-01,Netflix subscription,-732.76,Upi,Manual,Entertainment,Synthetic expense record,2025-12,2025-12-01,732.76,0.0
+2025-12-01,Swiggy lunch,-600.75,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-01,600.75,0.0
+2025-12-02,Local grocery store,-894.5,Cash,Manual,Groceries,Synthetic expense record,2025-12,2025-12-02,894.5,0.0
+2025-12-02,Netflix subscription,-732.76,Upi,Manual,Entertainment,Synthetic expense record,2025-12,2025-12-02,732.76,0.0
+2025-12-03,D-Mart groceries,-410.27,Upi,Manual,Groceries,Synthetic expense record,2025-12,2025-12-03,410.27,0.0
+2025-12-03,Local grocery store,-894.5,Cash,Manual,Groceries,Synthetic expense record,2025-12,2025-12-03,894.5,0.0
+2025-12-03,Reliance Fresh vegetables,-890.1,Net Banking,Manual,Groceries,Synthetic second transaction,2025-12,2025-12-03,890.1,0.0
+2025-12-04,D-Mart groceries,-410.27,Upi,Manual,Groceries,Synthetic expense record,2025-12,2025-12-04,410.27,0.0
+2025-12-04,Myntra clothing,-395.78,Upi,Manual,Shopping,Synthetic expense record,2025-12,2025-12-04,395.78,0.0
+2025-12-04,Reliance Fresh vegetables,-890.1,Net Banking,Manual,Groceries,Synthetic second transaction,2025-12,2025-12-04,890.1,0.0
+2025-12-05,Metro card recharge,-270.82,Debit Card,Manual,Transport,Synthetic second transaction,2025-12,2025-12-05,270.82,0.0
+2025-12-05,Myntra clothing,-395.78,Upi,Manual,Shopping,Synthetic expense record,2025-12,2025-12-05,395.78,0.0
+2025-12-06,Metro card recharge,-270.82,Debit Card,Manual,Transport,Synthetic second transaction,2025-12,2025-12-06,270.82,0.0
+2025-12-06,Petrol pump,-379.01,Net Banking,Manual,Transport,Synthetic expense record,2025-12,2025-12-06,379.01,0.0
+2025-12-07,Amazon order,-1496.58,Credit Card,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-07,1496.58,0.0
+2025-12-07,D-Mart groceries,-1530.75,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-07,1530.75,0.0
+2025-12-07,Petrol pump,-379.01,Net Banking,Manual,Transport,Synthetic expense record,2025-12,2025-12-07,379.01,0.0
+2025-12-08,Amazon order,-1496.58,Credit Card,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-08,1496.58,0.0
+2025-12-08,Cafe coffee,-667.32,Cash,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-08,667.32,0.0
+2025-12-08,D-Mart groceries,-1530.75,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-08,1530.75,0.0
+2025-12-09,Cafe coffee,-667.32,Cash,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-09,667.32,0.0
+2025-12-09,Monthly room rent,-7766.18,Credit Card,Manual,Rent,Synthetic expense record,2025-12,2025-12-09,7766.18,0.0
+2025-12-10,Monthly room rent,-7766.18,Credit Card,Manual,Rent,Synthetic expense record,2025-12,2025-12-10,7766.18,0.0
+2025-12-10,Python course fee,-2876.82,Net Banking,Manual,Education,Synthetic expense record,2025-12,2025-12-10,2876.82,0.0
+2025-12-11,Broadband bill,-1014.32,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-11,1014.32,0.0
+2025-12-11,Local grocery store,-498.08,Upi,Manual,Groceries,Synthetic second transaction,2025-12,2025-12-11,498.08,0.0
+2025-12-11,Python course fee,-2876.82,Net Banking,Manual,Education,Synthetic expense record,2025-12,2025-12-11,2876.82,0.0
+2025-12-12,Broadband bill,-1014.32,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-12,1014.32,0.0
+2025-12-12,Local grocery store,-498.08,Upi,Manual,Groceries,Synthetic second transaction,2025-12,2025-12-12,498.08,0.0
+2025-12-14,Swiggy lunch,-760.77,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-14,760.77,0.0
+2025-12-15,Netflix subscription,-503.58,Cash,Manual,Entertainment,Synthetic expense record,2025-12,2025-12-15,503.58,0.0
+2025-12-15,Swiggy lunch,-760.77,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-15,760.77,0.0
+2025-12-16,Health checkup,-612.26,Net Banking,Manual,Health,Synthetic expense record,2025-12,2025-12-16,612.26,0.0
+2025-12-16,Netflix subscription,-503.58,Cash,Manual,Entertainment,Synthetic expense record,2025-12,2025-12-16,503.58,0.0
+2025-12-17,Cafe coffee,-279.3,Net Banking,Manual,Food & Dining,Synthetic second transaction,2025-12,2025-12-17,279.3,0.0
+2025-12-17,Health checkup,-612.26,Net Banking,Manual,Health,Synthetic expense record,2025-12,2025-12-17,612.26,0.0
+2025-12-18,Cafe coffee,-279.3,Net Banking,Manual,Food & Dining,Synthetic second transaction,2025-12,2025-12-18,279.3,0.0
+2025-12-19,D-Mart groceries,-605.97,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-19,605.97,0.0
+2025-12-20,Amazon order,-1859.67,Net Banking,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-20,1859.67,0.0
+2025-12-20,D-Mart groceries,-605.97,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-20,605.97,0.0
+2025-12-20,Mobile recharge,-2066.23,Cash,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-20,2066.23,0.0
+2025-12-21,Amazon order,-1859.67,Net Banking,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-21,1859.67,0.0
+2025-12-21,D-Mart groceries,-1687.72,Cash,Manual,Groceries,Synthetic expense record,2025-12,2025-12-21,1687.72,0.0
+2025-12-21,Mobile recharge,-2066.23,Cash,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-21,2066.23,0.0
+2025-12-22,D-Mart groceries,-1687.72,Cash,Manual,Groceries,Synthetic expense record,2025-12,2025-12-22,1687.72,0.0
+2025-12-22,Flipkart purchase,-4313.62,Credit Card,Manual,Shopping,Synthetic expense record,2025-12,2025-12-22,4313.62,0.0
+2025-12-23,Broadband bill,-1921.54,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-23,1921.54,0.0
+2025-12-23,Cafe coffee,-345.66,Upi,Manual,Food & Dining,Synthetic second transaction,2025-12,2025-12-23,345.66,0.0
+2025-12-23,Flipkart purchase,-4313.62,Credit Card,Manual,Shopping,Synthetic expense record,2025-12,2025-12-23,4313.62,0.0
+2025-12-24,Broadband bill,-1921.54,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2025-12,2025-12-24,1921.54,0.0
+2025-12-24,Cafe coffee,-345.66,Upi,Manual,Food & Dining,Synthetic second transaction,2025-12,2025-12-24,345.66,0.0
+2025-12-24,Hostel fee,-10923.99,Debit Card,Manual,Rent,Synthetic expense record,2025-12,2025-12-24,10923.99,0.0
+2025-12-25,Hostel fee,-10923.99,Debit Card,Manual,Rent,Synthetic expense record,2025-12,2025-12-25,10923.99,0.0
+2025-12-25,Local grocery store,-1535.61,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-25,1535.61,0.0
+2025-12-26,Flipkart purchase,-3944.5,Cash,Manual,Shopping,Synthetic expense record,2025-12,2025-12-26,3944.5,0.0
+2025-12-26,Local grocery store,-1535.61,Credit Card,Manual,Groceries,Synthetic expense record,2025-12,2025-12-26,1535.61,0.0
+2025-12-27,Flipkart purchase,-3944.5,Cash,Manual,Shopping,Synthetic expense record,2025-12,2025-12-27,3944.5,0.0
+2025-12-27,Petrol pump,-810.16,Net Banking,Manual,Transport,Synthetic expense record,2025-12,2025-12-27,810.16,0.0
+2025-12-28,Cafe coffee,-739.19,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-28,739.19,0.0
+2025-12-28,Flipkart purchase,-1587.48,Upi,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-28,1587.48,0.0
+2025-12-28,Petrol pump,-810.16,Net Banking,Manual,Transport,Synthetic expense record,2025-12,2025-12-28,810.16,0.0
+2025-12-29,Cafe coffee,-739.19,Net Banking,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-29,739.19,0.0
+2025-12-29,Flipkart purchase,-1587.48,Upi,Manual,Shopping,Synthetic second transaction,2025-12,2025-12-29,1587.48,0.0
+2025-12-30,Monthly room rent,-7410.42,Upi,Manual,Rent,Synthetic expense record,2025-12,2025-12-30,7410.42,0.0
+2025-12-30,Uber ride,-101.97,Debit Card,Manual,Transport,Synthetic second transaction,2025-12,2025-12-30,101.97,0.0
+2025-12-31,Monthly room rent,-7410.42,Upi,Manual,Rent,Synthetic expense record,2025-12,2025-12-31,7410.42,0.0
+2025-12-31,Swiggy lunch,-164.31,Debit Card,Manual,Food & Dining,Synthetic expense record,2025-12,2025-12-31,164.31,0.0
+2025-12-31,Uber ride,-101.97,Debit Card,Manual,Transport,Synthetic second transaction,2025-12,2025-12-31,101.97,0.0
+2026-01-01,Cafe coffee,-538.76,Cash,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-01,538.76,0.0
+2026-01-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2026-01,2026-01-01,0.0,35000.0
+2026-01-01,Swiggy lunch,-164.31,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-01,164.31,0.0
+2026-01-02,Cafe coffee,-538.76,Cash,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-02,538.76,0.0
+2026-01-02,Zomato dinner,-316.5,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-02,316.5,0.0
+2026-01-03,Reliance Fresh vegetables,-829.1,Net Banking,Manual,Groceries,Synthetic expense record,2026-01,2026-01-03,829.1,0.0
+2026-01-03,Swiggy lunch,-121.7,Net Banking,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-03,121.7,0.0
+2026-01-03,Zomato dinner,-316.5,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-03,316.5,0.0
+2026-01-04,Pharmacy medicine,-2725.48,Net Banking,Manual,Health,Synthetic expense record,2026-01,2026-01-04,2725.48,0.0
+2026-01-04,Reliance Fresh vegetables,-829.1,Net Banking,Manual,Groceries,Synthetic expense record,2026-01,2026-01-04,829.1,0.0
+2026-01-04,Swiggy lunch,-121.7,Net Banking,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-04,121.7,0.0
+2026-01-05,Myntra clothing,-3571.78,Net Banking,Manual,Shopping,Synthetic expense record,2026-01,2026-01-05,3571.78,0.0
+2026-01-05,Pharmacy medicine,-2725.48,Net Banking,Manual,Health,Synthetic expense record,2026-01,2026-01-05,2725.48,0.0
+2026-01-06,Health checkup,-1485.09,Upi,Manual,Health,Synthetic expense record,2026-01,2026-01-06,1485.09,0.0
+2026-01-06,Myntra clothing,-3571.78,Net Banking,Manual,Shopping,Synthetic expense record,2026-01,2026-01-06,3571.78,0.0
+2026-01-07,D-Mart groceries,-990.71,Credit Card,Manual,Groceries,Synthetic expense record,2026-01,2026-01-07,990.71,0.0
+2026-01-07,Health checkup,-1485.09,Upi,Manual,Health,Synthetic expense record,2026-01,2026-01-07,1485.09,0.0
+2026-01-08,D-Mart groceries,-990.71,Credit Card,Manual,Groceries,Synthetic expense record,2026-01,2026-01-08,990.71,0.0
+2026-01-08,Metro card recharge,-446.8,Debit Card,Manual,Transport,Synthetic expense record,2026-01,2026-01-08,446.8,0.0
+2026-01-09,Apartment rent,-11539.91,Credit Card,Manual,Rent,Synthetic expense record,2026-01,2026-01-09,11539.91,0.0
+2026-01-09,Metro card recharge,-446.8,Debit Card,Manual,Transport,Synthetic expense record,2026-01,2026-01-09,446.8,0.0
+2026-01-10,Apartment rent,-11539.91,Credit Card,Manual,Rent,Synthetic expense record,2026-01,2026-01-10,11539.91,0.0
+2026-01-10,Pharmacy medicine,-2020.3,Debit Card,Manual,Health,Synthetic expense record,2026-01,2026-01-10,2020.3,0.0
+2026-01-11,Pharmacy medicine,-2020.3,Debit Card,Manual,Health,Synthetic expense record,2026-01,2026-01-11,2020.3,0.0
+2026-01-11,Zomato dinner,-729.96,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-11,729.96,0.0
+2026-01-12,Zomato dinner,-729.96,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-01,2026-01-12,729.96,0.0
+2026-01-12,Zomato dinner,-464.77,Cash,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-12,464.77,0.0
+2026-01-13,D-Mart groceries,-1700.71,Cash,Manual,Groceries,Synthetic expense record,2026-01,2026-01-13,1700.71,0.0
+2026-01-13,Zomato dinner,-464.77,Cash,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-13,464.77,0.0
+2026-01-14,D-Mart groceries,-1700.71,Cash,Manual,Groceries,Synthetic expense record,2026-01,2026-01-14,1700.71,0.0
+2026-01-17,D-Mart groceries,-1205.06,Upi,Manual,Groceries,Synthetic expense record,2026-01,2026-01-17,1205.06,0.0
+2026-01-18,D-Mart groceries,-1205.06,Upi,Manual,Groceries,Synthetic expense record,2026-01,2026-01-18,1205.06,0.0
+2026-01-18,Petrol pump,-665.35,Cash,Manual,Transport,Synthetic expense record,2026-01,2026-01-18,665.35,0.0
+2026-01-19,Amazon order,-4211.19,Net Banking,Manual,Shopping,Synthetic expense record,2026-01,2026-01-19,4211.19,0.0
+2026-01-19,Local grocery store,-676.29,Upi,Manual,Groceries,Synthetic second transaction,2026-01,2026-01-19,676.29,0.0
+2026-01-19,Petrol pump,-665.35,Cash,Manual,Transport,Synthetic expense record,2026-01,2026-01-19,665.35,0.0
+2026-01-20,Amazon order,-4211.19,Net Banking,Manual,Shopping,Synthetic expense record,2026-01,2026-01-20,4211.19,0.0
+2026-01-20,Local grocery store,-676.29,Upi,Manual,Groceries,Synthetic second transaction,2026-01,2026-01-20,676.29,0.0
+2026-01-20,Myntra clothing,-1701.28,Debit Card,Manual,Shopping,Synthetic expense record,2026-01,2026-01-20,1701.28,0.0
+2026-01-21,Myntra clothing,-1701.28,Debit Card,Manual,Shopping,Synthetic expense record,2026-01,2026-01-21,1701.28,0.0
+2026-01-21,Swiggy lunch,-661.04,Debit Card,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-21,661.04,0.0
+2026-01-21,Uber ride,-432.17,Net Banking,Manual,Transport,Synthetic expense record,2026-01,2026-01-21,432.17,0.0
+2026-01-22,Spotify premium,-896.09,Net Banking,Manual,Entertainment,Synthetic expense record,2026-01,2026-01-22,896.09,0.0
+2026-01-22,Swiggy lunch,-661.04,Debit Card,Manual,Food & Dining,Synthetic second transaction,2026-01,2026-01-22,661.04,0.0
+2026-01-22,Uber ride,-432.17,Net Banking,Manual,Transport,Synthetic expense record,2026-01,2026-01-22,432.17,0.0
+2026-01-23,Petrol pump,-1185.03,Upi,Manual,Transport,Synthetic expense record,2026-01,2026-01-23,1185.03,0.0
+2026-01-23,Spotify premium,-896.09,Net Banking,Manual,Entertainment,Synthetic expense record,2026-01,2026-01-23,896.09,0.0
+2026-01-24,Petrol pump,-1185.03,Upi,Manual,Transport,Synthetic expense record,2026-01,2026-01-24,1185.03,0.0
+2026-01-24,Pharmacy medicine,-1976.55,Upi,Manual,Health,Synthetic expense record,2026-01,2026-01-24,1976.55,0.0
+2026-01-25,Local grocery store,-954.19,Cash,Manual,Groceries,Synthetic expense record,2026-01,2026-01-25,954.19,0.0
+2026-01-25,Pharmacy medicine,-1976.55,Upi,Manual,Health,Synthetic expense record,2026-01,2026-01-25,1976.55,0.0
+2026-01-26,Local grocery store,-954.19,Cash,Manual,Groceries,Synthetic expense record,2026-01,2026-01-26,954.19,0.0
+2026-01-26,Petrol pump,-418.16,Debit Card,Manual,Transport,Synthetic expense record,2026-01,2026-01-26,418.16,0.0
+2026-01-27,Monthly SIP,-4516.8,Cash,Manual,Savings,Synthetic expense record,2026-01,2026-01-27,4516.8,0.0
+2026-01-27,Petrol pump,-418.16,Debit Card,Manual,Transport,Synthetic expense record,2026-01,2026-01-27,418.16,0.0
+2026-01-28,D-Mart groceries,-173.2,Net Banking,Manual,Groceries,Synthetic second transaction,2026-01,2026-01-28,173.2,0.0
+2026-01-28,Emergency fund transfer,-3662.74,Upi,Manual,Savings,Synthetic expense record,2026-01,2026-01-28,3662.74,0.0
+2026-01-28,Monthly SIP,-4516.8,Cash,Manual,Savings,Synthetic expense record,2026-01,2026-01-28,4516.8,0.0
+2026-01-29,D-Mart groceries,-173.2,Net Banking,Manual,Groceries,Synthetic second transaction,2026-01,2026-01-29,173.2,0.0
+2026-01-29,Emergency fund transfer,-3662.74,Upi,Manual,Savings,Synthetic expense record,2026-01,2026-01-29,3662.74,0.0
+2026-01-29,Python course fee,-894.16,Credit Card,Manual,Education,Synthetic expense record,2026-01,2026-01-29,894.16,0.0
+2026-01-30,Local grocery store,-330.07,Net Banking,Manual,Groceries,Synthetic expense record,2026-01,2026-01-30,330.07,0.0
+2026-01-30,Python course fee,-894.16,Credit Card,Manual,Education,Synthetic expense record,2026-01,2026-01-30,894.16,0.0
+2026-01-31,Health checkup,-341.39,Cash,Manual,Health,Synthetic expense record,2026-01,2026-01-31,341.39,0.0
+2026-01-31,Local grocery store,-330.07,Net Banking,Manual,Groceries,Synthetic expense record,2026-01,2026-01-31,330.07,0.0
+2026-02-01,BookMyShow movie,-1281.11,Net Banking,Manual,Entertainment,Synthetic expense record,2026-02,2026-02-01,1281.11,0.0
+2026-02-01,Health checkup,-341.39,Cash,Manual,Health,Synthetic expense record,2026-02,2026-02-01,341.39,0.0
+2026-02-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2026-02,2026-02-01,0.0,35000.0
+2026-02-01,Swiggy lunch,-166.2,Cash,Manual,Food & Dining,Synthetic second transaction,2026-02,2026-02-01,166.2,0.0
+2026-02-02,Amazon order,-3874.75,Debit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-02,3874.75,0.0
+2026-02-02,BookMyShow movie,-1281.11,Net Banking,Manual,Entertainment,Synthetic expense record,2026-02,2026-02-02,1281.11,0.0
+2026-02-02,Swiggy lunch,-166.2,Cash,Manual,Food & Dining,Synthetic second transaction,2026-02,2026-02-02,166.2,0.0
+2026-02-03,Amazon order,-3874.75,Debit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-03,3874.75,0.0
+2026-02-03,Cafe coffee,-709.22,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-03,709.22,0.0
+2026-02-04,Cafe coffee,-709.22,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-04,709.22,0.0
+2026-02-04,Myntra clothing,-477.87,Credit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-04,477.87,0.0
+2026-02-05,Local grocery store,-534.48,Credit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-05,534.48,0.0
+2026-02-05,Myntra clothing,-477.87,Credit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-05,477.87,0.0
+2026-02-06,Local grocery store,-534.48,Credit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-06,534.48,0.0
+2026-02-07,D-Mart groceries,-1716.34,Debit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-07,1716.34,0.0
+2026-02-08,Amazon order,-4250.5,Upi,Manual,Shopping,Synthetic expense record,2026-02,2026-02-08,4250.5,0.0
+2026-02-08,D-Mart groceries,-1716.34,Debit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-08,1716.34,0.0
+2026-02-09,Amazon order,-4250.5,Upi,Manual,Shopping,Synthetic expense record,2026-02,2026-02-09,4250.5,0.0
+2026-02-09,Uber ride,-213.52,Net Banking,Manual,Transport,Synthetic expense record,2026-02,2026-02-09,213.52,0.0
+2026-02-10,Metro card recharge,-764.31,Debit Card,Manual,Transport,Synthetic expense record,2026-02,2026-02-10,764.31,0.0
+2026-02-10,Uber ride,-213.52,Net Banking,Manual,Transport,Synthetic expense record,2026-02,2026-02-10,213.52,0.0
+2026-02-11,Metro card recharge,-764.31,Debit Card,Manual,Transport,Synthetic expense record,2026-02,2026-02-11,764.31,0.0
+2026-02-11,Uber ride,-263.36,Debit Card,Manual,Transport,Synthetic second transaction,2026-02,2026-02-11,263.36,0.0
+2026-02-11,Zomato dinner,-608.29,Cash,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-11,608.29,0.0
+2026-02-12,Mobile recharge,-2084.81,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-12,2084.81,0.0
+2026-02-12,Uber ride,-263.36,Debit Card,Manual,Transport,Synthetic second transaction,2026-02,2026-02-12,263.36,0.0
+2026-02-12,Zomato dinner,-608.29,Cash,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-12,608.29,0.0
+2026-02-13,Mobile recharge,-2084.81,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-13,2084.81,0.0
+2026-02-13,Python course fee,-2034.72,Cash,Manual,Education,Synthetic expense record,2026-02,2026-02-13,2034.72,0.0
+2026-02-14,Mobile recharge,-2168.09,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-14,2168.09,0.0
+2026-02-14,Python course fee,-2034.72,Cash,Manual,Education,Synthetic expense record,2026-02,2026-02-14,2034.72,0.0
+2026-02-15,Electricity bill,-2319.69,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-15,2319.69,0.0
+2026-02-15,Mobile recharge,-2168.09,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-15,2168.09,0.0
+2026-02-16,Electricity bill,-2319.69,Net Banking,Manual,Bills & Utilities,Synthetic expense record,2026-02,2026-02-16,2319.69,0.0
+2026-02-16,Flipkart purchase,-881.38,Debit Card,Manual,Shopping,Synthetic second transaction,2026-02,2026-02-16,881.38,0.0
+2026-02-16,Local grocery store,-361.69,Credit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-16,361.69,0.0
+2026-02-17,Flipkart purchase,-881.38,Debit Card,Manual,Shopping,Synthetic second transaction,2026-02,2026-02-17,881.38,0.0
+2026-02-17,Local grocery store,-361.69,Credit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-17,361.69,0.0
+2026-02-17,Zomato dinner,-736.43,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-17,736.43,0.0
+2026-02-18,Zomato dinner,-736.43,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-18,736.43,0.0
+2026-02-19,Flipkart purchase,-802.62,Debit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-19,802.62,0.0
+2026-02-20,Flipkart purchase,-802.62,Debit Card,Manual,Shopping,Synthetic expense record,2026-02,2026-02-20,802.62,0.0
+2026-02-21,BookMyShow movie,-1102.0,Cash,Manual,Entertainment,Synthetic expense record,2026-02,2026-02-21,1102.0,0.0
+2026-02-22,BookMyShow movie,-1102.0,Cash,Manual,Entertainment,Synthetic expense record,2026-02,2026-02-22,1102.0,0.0
+2026-02-22,Petrol pump,-495.11,Net Banking,Manual,Transport,Synthetic second transaction,2026-02,2026-02-22,495.11,0.0
+2026-02-22,Zomato dinner,-555.82,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-22,555.82,0.0
+2026-02-23,Petrol pump,-495.11,Net Banking,Manual,Transport,Synthetic second transaction,2026-02,2026-02-23,495.11,0.0
+2026-02-23,Zomato dinner,-555.82,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-23,555.82,0.0
+2026-02-24,Uber ride,-519.68,Debit Card,Manual,Transport,Synthetic expense record,2026-02,2026-02-24,519.68,0.0
+2026-02-25,Uber ride,-519.68,Debit Card,Manual,Transport,Synthetic expense record,2026-02,2026-02-25,519.68,0.0
+2026-02-25,Uber ride,-248.75,Upi,Manual,Transport,Synthetic expense record,2026-02,2026-02-25,248.75,0.0
+2026-02-26,Uber ride,-248.75,Upi,Manual,Transport,Synthetic expense record,2026-02,2026-02-26,248.75,0.0
+2026-02-26,Zomato dinner,-362.41,Upi,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-26,362.41,0.0
+2026-02-27,Local grocery store,-627.68,Debit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-27,627.68,0.0
+2026-02-27,Zomato dinner,-362.41,Upi,Manual,Food & Dining,Synthetic expense record,2026-02,2026-02-27,362.41,0.0
+2026-02-28,Flipkart purchase,-3504.19,Net Banking,Manual,Shopping,Synthetic expense record,2026-02,2026-02-28,3504.19,0.0
+2026-02-28,Local grocery store,-627.68,Debit Card,Manual,Groceries,Synthetic expense record,2026-02,2026-02-28,627.68,0.0
+2026-03-01,Flipkart purchase,-3504.19,Net Banking,Manual,Shopping,Synthetic expense record,2026-03,2026-03-01,3504.19,0.0
+2026-03-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2026-03,2026-03-01,0.0,35000.0
+2026-03-01,Zomato dinner,-820.92,Upi,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-01,820.92,0.0
+2026-03-02,Zomato dinner,-820.92,Upi,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-02,820.92,0.0
+2026-03-05,Electricity bill,-651.95,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2026-03,2026-03-05,651.95,0.0
+2026-03-06,Electricity bill,-651.95,Debit Card,Manual,Bills & Utilities,Synthetic expense record,2026-03,2026-03-06,651.95,0.0
+2026-03-06,Swiggy lunch,-655.75,Cash,Manual,Food & Dining,Synthetic second transaction,2026-03,2026-03-06,655.75,0.0
+2026-03-06,Zomato dinner,-401.25,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-06,401.25,0.0
+2026-03-07,Amazon order,-330.72,Debit Card,Manual,Shopping,Synthetic expense record,2026-03,2026-03-07,330.72,0.0
+2026-03-07,Swiggy lunch,-655.75,Cash,Manual,Food & Dining,Synthetic second transaction,2026-03,2026-03-07,655.75,0.0
+2026-03-07,Zomato dinner,-401.25,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-07,401.25,0.0
+2026-03-08,Amazon order,-330.72,Debit Card,Manual,Shopping,Synthetic expense record,2026-03,2026-03-08,330.72,0.0
+2026-03-08,Emergency fund transfer,-3481.43,Net Banking,Manual,Savings,Synthetic expense record,2026-03,2026-03-08,3481.43,0.0
+2026-03-09,Emergency fund transfer,-3481.43,Net Banking,Manual,Savings,Synthetic expense record,2026-03,2026-03-09,3481.43,0.0
+2026-03-11,Reliance Fresh vegetables,-502.07,Cash,Manual,Groceries,Synthetic second transaction,2026-03,2026-03-11,502.07,0.0
+2026-03-12,Monthly SIP,-4938.31,Debit Card,Manual,Savings,Synthetic expense record,2026-03,2026-03-12,4938.31,0.0
+2026-03-12,Reliance Fresh vegetables,-502.07,Cash,Manual,Groceries,Synthetic second transaction,2026-03,2026-03-12,502.07,0.0
+2026-03-13,Monthly SIP,-4938.31,Debit Card,Manual,Savings,Synthetic expense record,2026-03,2026-03-13,4938.31,0.0
+2026-03-13,Uber ride,-218.73,Credit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-13,218.73,0.0
+2026-03-14,Monthly SIP,-2859.89,Upi,Manual,Savings,Synthetic expense record,2026-03,2026-03-14,2859.89,0.0
+2026-03-14,Uber ride,-218.73,Credit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-14,218.73,0.0
+2026-03-15,Monthly SIP,-2859.89,Upi,Manual,Savings,Synthetic expense record,2026-03,2026-03-15,2859.89,0.0
+2026-03-15,Myntra clothing,-1499.79,Debit Card,Manual,Shopping,Synthetic second transaction,2026-03,2026-03-15,1499.79,0.0
+2026-03-16,Myntra clothing,-1499.79,Debit Card,Manual,Shopping,Synthetic second transaction,2026-03,2026-03-16,1499.79,0.0
+2026-03-17,Uber ride,-134.54,Credit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-17,134.54,0.0
+2026-03-18,Online certification,-3062.73,Cash,Manual,Education,Synthetic expense record,2026-03,2026-03-18,3062.73,0.0
+2026-03-18,Uber ride,-134.54,Credit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-18,134.54,0.0
+2026-03-19,Cafe coffee,-636.18,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-19,636.18,0.0
+2026-03-19,Flipkart purchase,-1773.9,Debit Card,Manual,Shopping,Synthetic second transaction,2026-03,2026-03-19,1773.9,0.0
+2026-03-19,Online certification,-3062.73,Cash,Manual,Education,Synthetic expense record,2026-03,2026-03-19,3062.73,0.0
+2026-03-20,Cafe coffee,-636.18,Credit Card,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-20,636.18,0.0
+2026-03-20,Flipkart purchase,-1773.9,Debit Card,Manual,Shopping,Synthetic second transaction,2026-03,2026-03-20,1773.9,0.0
+2026-03-20,Monthly room rent,-10193.87,Upi,Manual,Rent,Synthetic expense record,2026-03,2026-03-20,10193.87,0.0
+2026-03-21,Health checkup,-1023.02,Credit Card,Manual,Health,Synthetic expense record,2026-03,2026-03-21,1023.02,0.0
+2026-03-21,Monthly room rent,-10193.87,Upi,Manual,Rent,Synthetic expense record,2026-03,2026-03-21,10193.87,0.0
+2026-03-22,Health checkup,-1023.02,Credit Card,Manual,Health,Synthetic expense record,2026-03,2026-03-22,1023.02,0.0
+2026-03-22,Health checkup,-709.01,Debit Card,Manual,Health,Synthetic expense record,2026-03,2026-03-22,709.01,0.0
+2026-03-23,Book purchase,-3495.92,Upi,Manual,Education,Synthetic expense record,2026-03,2026-03-23,3495.92,0.0
+2026-03-23,Health checkup,-709.01,Debit Card,Manual,Health,Synthetic expense record,2026-03,2026-03-23,709.01,0.0
+2026-03-24,Book purchase,-3495.92,Upi,Manual,Education,Synthetic expense record,2026-03,2026-03-24,3495.92,0.0
+2026-03-24,Broadband bill,-2794.19,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2026-03,2026-03-24,2794.19,0.0
+2026-03-25,Broadband bill,-2794.19,Credit Card,Manual,Bills & Utilities,Synthetic expense record,2026-03,2026-03-25,2794.19,0.0
+2026-03-25,Hostel fee,-9233.04,Cash,Manual,Rent,Synthetic expense record,2026-03,2026-03-25,9233.04,0.0
+2026-03-26,Hostel fee,-9233.04,Cash,Manual,Rent,Synthetic expense record,2026-03,2026-03-26,9233.04,0.0
+2026-03-26,Zomato dinner,-134.67,Upi,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-26,134.67,0.0
+2026-03-27,Petrol pump,-1154.31,Debit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-27,1154.31,0.0
+2026-03-27,Zomato dinner,-134.67,Upi,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-27,134.67,0.0
+2026-03-28,Hostel fee,-7793.03,Cash,Manual,Rent,Synthetic expense record,2026-03,2026-03-28,7793.03,0.0
+2026-03-28,Petrol pump,-1154.31,Debit Card,Manual,Transport,Synthetic expense record,2026-03,2026-03-28,1154.31,0.0
+2026-03-29,BookMyShow movie,-947.1,Credit Card,Manual,Entertainment,Synthetic expense record,2026-03,2026-03-29,947.1,0.0
+2026-03-29,Hostel fee,-7793.03,Cash,Manual,Rent,Synthetic expense record,2026-03,2026-03-29,7793.03,0.0
+2026-03-30,BookMyShow movie,-947.1,Credit Card,Manual,Entertainment,Synthetic expense record,2026-03,2026-03-30,947.1,0.0
+2026-03-30,Swiggy lunch,-249.02,Cash,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-30,249.02,0.0
+2026-03-31,Book purchase,-2797.43,Net Banking,Manual,Education,Synthetic expense record,2026-03,2026-03-31,2797.43,0.0
+2026-03-31,Swiggy lunch,-249.02,Cash,Manual,Food & Dining,Synthetic expense record,2026-03,2026-03-31,249.02,0.0
+2026-04-01,Book purchase,-2797.43,Net Banking,Manual,Education,Synthetic expense record,2026-04,2026-04-01,2797.43,0.0
+2026-04-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2026-04,2026-04-01,0.0,35000.0
+2026-04-03,Uber ride,-302.98,Credit Card,Manual,Transport,Synthetic second transaction,2026-04,2026-04-03,302.98,0.0
+2026-04-04,Amazon order,-481.76,Net Banking,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-04,481.76,0.0
+2026-04-04,Emergency fund transfer,-3050.93,Net Banking,Manual,Savings,Synthetic expense record,2026-04,2026-04-04,3050.93,0.0
+2026-04-04,Uber ride,-302.98,Credit Card,Manual,Transport,Synthetic second transaction,2026-04,2026-04-04,302.98,0.0
+2026-04-05,Amazon order,-481.76,Net Banking,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-05,481.76,0.0
+2026-04-05,D-Mart groceries,-955.43,Upi,Manual,Groceries,Synthetic expense record,2026-04,2026-04-05,955.43,0.0
+2026-04-05,Emergency fund transfer,-3050.93,Net Banking,Manual,Savings,Synthetic expense record,2026-04,2026-04-05,3050.93,0.0
+2026-04-06,D-Mart groceries,-955.43,Upi,Manual,Groceries,Synthetic expense record,2026-04,2026-04-06,955.43,0.0
+2026-04-06,Local grocery store,-845.98,Debit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-06,845.98,0.0
+2026-04-07,Local grocery store,-845.98,Debit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-07,845.98,0.0
+2026-04-07,Petrol pump,-100.43,Debit Card,Manual,Transport,Synthetic second transaction,2026-04,2026-04-07,100.43,0.0
+2026-04-07,Zomato dinner,-447.12,Upi,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-07,447.12,0.0
+2026-04-08,Electricity bill,-1574.8,Upi,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-08,1574.8,0.0
+2026-04-08,Petrol pump,-100.43,Debit Card,Manual,Transport,Synthetic second transaction,2026-04,2026-04-08,100.43,0.0
+2026-04-08,Zomato dinner,-447.12,Upi,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-08,447.12,0.0
+2026-04-09,Electricity bill,-1574.8,Upi,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-09,1574.8,0.0
+2026-04-10,Swiggy lunch,-321.26,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-10,321.26,0.0
+2026-04-11,Swiggy lunch,-321.26,Net Banking,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-11,321.26,0.0
+2026-04-11,Zomato dinner,-892.22,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-11,892.22,0.0
+2026-04-12,D-Mart groceries,-323.43,Credit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-12,323.43,0.0
+2026-04-12,Zomato dinner,-892.22,Debit Card,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-12,892.22,0.0
+2026-04-13,D-Mart groceries,-323.43,Credit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-13,323.43,0.0
+2026-04-13,Zomato dinner,-145.97,Upi,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-13,145.97,0.0
+2026-04-14,Broadband bill,-1816.47,Cash,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-14,1816.47,0.0
+2026-04-14,Metro card recharge,-328.6,Net Banking,Manual,Transport,Synthetic second transaction,2026-04,2026-04-14,328.6,0.0
+2026-04-14,Zomato dinner,-145.97,Upi,Manual,Food & Dining,Synthetic expense record,2026-04,2026-04-14,145.97,0.0
+2026-04-15,Broadband bill,-1816.47,Cash,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-15,1816.47,0.0
+2026-04-15,Metro card recharge,-328.6,Net Banking,Manual,Transport,Synthetic second transaction,2026-04,2026-04-15,328.6,0.0
+2026-04-15,Pharmacy medicine,-897.02,Upi,Manual,Health,Synthetic expense record,2026-04,2026-04-15,897.02,0.0
+2026-04-16,Pharmacy medicine,-897.02,Upi,Manual,Health,Synthetic expense record,2026-04,2026-04-16,897.02,0.0
+2026-04-16,Recurring deposit,-2446.14,Net Banking,Manual,Savings,Synthetic expense record,2026-04,2026-04-16,2446.14,0.0
+2026-04-17,Recurring deposit,-2446.14,Net Banking,Manual,Savings,Synthetic expense record,2026-04,2026-04-17,2446.14,0.0
+2026-04-18,Petrol pump,-435.75,Net Banking,Manual,Transport,Synthetic expense record,2026-04,2026-04-18,435.75,0.0
+2026-04-18,Zomato dinner,-301.35,Credit Card,Manual,Food & Dining,Synthetic second transaction,2026-04,2026-04-18,301.35,0.0
+2026-04-19,Petrol pump,-435.75,Net Banking,Manual,Transport,Synthetic expense record,2026-04,2026-04-19,435.75,0.0
+2026-04-19,Spotify premium,-1105.63,Credit Card,Manual,Entertainment,Synthetic expense record,2026-04,2026-04-19,1105.63,0.0
+2026-04-19,Zomato dinner,-301.35,Credit Card,Manual,Food & Dining,Synthetic second transaction,2026-04,2026-04-19,301.35,0.0
+2026-04-20,Spotify premium,-1105.63,Credit Card,Manual,Entertainment,Synthetic expense record,2026-04,2026-04-20,1105.63,0.0
+2026-04-21,D-Mart groceries,-1324.3,Upi,Manual,Groceries,Synthetic expense record,2026-04,2026-04-21,1324.3,0.0
+2026-04-22,D-Mart groceries,-1324.3,Upi,Manual,Groceries,Synthetic expense record,2026-04,2026-04-22,1324.3,0.0
+2026-04-22,Flipkart purchase,-2484.44,Upi,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-22,2484.44,0.0
+2026-04-23,Flipkart purchase,-2484.44,Upi,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-23,2484.44,0.0
+2026-04-23,Hostel fee,-11342.09,Debit Card,Manual,Rent,Synthetic expense record,2026-04,2026-04-23,11342.09,0.0
+2026-04-24,D-Mart groceries,-1171.58,Debit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-24,1171.58,0.0
+2026-04-24,Hostel fee,-11342.09,Debit Card,Manual,Rent,Synthetic expense record,2026-04,2026-04-24,11342.09,0.0
+2026-04-25,D-Mart groceries,-1171.58,Debit Card,Manual,Groceries,Synthetic expense record,2026-04,2026-04-25,1171.58,0.0
+2026-04-25,Uber ride,-318.07,Upi,Manual,Transport,Synthetic second transaction,2026-04,2026-04-25,318.07,0.0
+2026-04-26,Uber ride,-318.07,Upi,Manual,Transport,Synthetic second transaction,2026-04,2026-04-26,318.07,0.0
+2026-04-27,Broadband bill,-1350.8,Cash,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-27,1350.8,0.0
+2026-04-28,BookMyShow movie,-1477.6,Upi,Manual,Entertainment,Synthetic expense record,2026-04,2026-04-28,1477.6,0.0
+2026-04-28,Broadband bill,-1350.8,Cash,Manual,Bills & Utilities,Synthetic expense record,2026-04,2026-04-28,1350.8,0.0
+2026-04-29,Amazon order,-1138.77,Net Banking,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-29,1138.77,0.0
+2026-04-29,Book purchase,-1940.75,Debit Card,Manual,Education,Synthetic expense record,2026-04,2026-04-29,1940.75,0.0
+2026-04-29,BookMyShow movie,-1477.6,Upi,Manual,Entertainment,Synthetic expense record,2026-04,2026-04-29,1477.6,0.0
+2026-04-30,Amazon order,-1138.77,Net Banking,Manual,Shopping,Synthetic second transaction,2026-04,2026-04-30,1138.77,0.0
+2026-04-30,Book purchase,-1940.75,Debit Card,Manual,Education,Synthetic expense record,2026-04,2026-04-30,1940.75,0.0
+2026-04-30,Recurring deposit,-1713.77,Cash,Manual,Savings,Synthetic expense record,2026-04,2026-04-30,1713.77,0.0
+2026-05-01,Cafe coffee,-376.58,Net Banking,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-01,376.58,0.0
+2026-05-01,Monthly salary,35000.0,Net Banking,Manual,Income,Synthetic income record,2026-05,2026-05-01,0.0,35000.0
+2026-05-01,Recurring deposit,-1713.77,Cash,Manual,Savings,Synthetic expense record,2026-05,2026-05-01,1713.77,0.0
+2026-05-02,Cafe coffee,-376.58,Net Banking,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-02,376.58,0.0
+2026-05-03,Spotify premium,-1136.76,Debit Card,Manual,Entertainment,Synthetic expense record,2026-05,2026-05-03,1136.76,0.0
+2026-05-04,Apartment rent,-11260.65,Net Banking,Manual,Rent,Synthetic expense record,2026-05,2026-05-04,11260.65,0.0
+2026-05-04,Spotify premium,-1136.76,Debit Card,Manual,Entertainment,Synthetic expense record,2026-05,2026-05-04,1136.76,0.0
+2026-05-04,Swiggy lunch,-543.6,Credit Card,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-04,543.6,0.0
+2026-05-05,Apartment rent,-11260.65,Net Banking,Manual,Rent,Synthetic expense record,2026-05,2026-05-05,11260.65,0.0
+2026-05-05,Swiggy lunch,-543.6,Credit Card,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-05,543.6,0.0
+2026-05-06,Doctor consultation,-1292.86,Upi,Manual,Health,Synthetic expense record,2026-05,2026-05-06,1292.86,0.0
+2026-05-07,Doctor consultation,-1292.86,Upi,Manual,Health,Synthetic expense record,2026-05,2026-05-07,1292.86,0.0
+2026-05-07,Metro card recharge,-753.99,Credit Card,Manual,Transport,Synthetic expense record,2026-05,2026-05-07,753.99,0.0
+2026-05-08,Metro card recharge,-753.99,Credit Card,Manual,Transport,Synthetic expense record,2026-05,2026-05-08,753.99,0.0
+2026-05-08,Petrol pump,-521.4,Net Banking,Manual,Transport,Synthetic expense record,2026-05,2026-05-08,521.4,0.0
+2026-05-08,Swiggy lunch,-507.58,Upi,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-08,507.58,0.0
+2026-05-09,Petrol pump,-521.4,Net Banking,Manual,Transport,Synthetic expense record,2026-05,2026-05-09,521.4,0.0
+2026-05-09,Swiggy lunch,-507.58,Upi,Manual,Food & Dining,Synthetic second transaction,2026-05,2026-05-09,507.58,0.0

@@ -1,0 +1,23 @@
+Personal Expense Tracker - Summary Report
+================================================
+Total Income: Rs. 210,000.00
+Total Spending: Rs. 578,494.60
+Net Savings: Rs. -368,494.60
+Average Daily Spending: Rs. 3,286.90
+Highest Spending Category: Rent
+
+Top Spending Categories:
+- Rent: Rs. 174,926.36
+- Shopping: Rs. 89,165.14
+- Savings: Rs. 57,946.62
+- Groceries: Rs. 51,896.94
+- Education: Rs. 43,899.00
+
+Monthly Summary:
+- 2025-11: spent Rs. 41,961.41, income Rs. 0.00, savings Rs. -41,961.41
+- 2025-12: spent Rs. 124,430.92, income Rs. 35,000.00, savings Rs. -89,430.92
+- 2026-01: spent Rs. 104,587.58, income Rs. 35,000.00, savings Rs. -69,587.58
+- 2026-02: spent Rs. 64,167.24, income Rs. 35,000.00, savings Rs. -29,167.24
+- 2026-03: spent Rs. 125,692.30, income Rs. 35,000.00, savings Rs. -90,692.30
+- 2026-04: spent Rs. 83,154.54, income Rs. 35,000.00, savings Rs. -48,154.54
+- 2026-05: spent Rs. 34,500.61, income Rs. 35,000.00, savings Rs. 499.39
